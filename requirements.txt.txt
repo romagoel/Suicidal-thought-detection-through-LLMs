@@ -1,0 +1,16 @@
+
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+nltk
+spacy
+transformers
+datasets
+torch
+sentencepiece
+accelerate
+googletrans==4.0.0rc1
+tqdm
+openpyxl
